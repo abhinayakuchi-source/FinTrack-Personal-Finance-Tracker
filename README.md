@@ -172,7 +172,7 @@ To display an image in this README, upload it to your repository and use:
 ## 🌐 Live Demo
 
 **Live Project:**  
-[FinTrack – Personal Finance Tracker][(https://abhinayakuchi-source.github.io/FinTrack-Personal-Finance-Tracker/?utm_source=chatgpt.com)]
+[FinTrack – Personal Finance Tracker](https://abhinayakuchi-source.github.io/FinTrack-Personal-Finance-Tracker/)
 
 *The link will work after successfully enabling GitHub Pages for this repository.*
 
