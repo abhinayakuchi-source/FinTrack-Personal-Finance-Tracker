@@ -161,11 +161,7 @@ project screenshots
 | Expense Analysis | Adding analysis screenshot here |
 | Currency Converter | Adding currency converter screenshot here |
 
-To display an image in this README, upload it to your repository and use:
 
-```markdown
-![Dashboard](assets/dashboard.png)
-```
 
 ---
 
