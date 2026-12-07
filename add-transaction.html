@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinTrack | Add Transaction</title>
+  <link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script>
+</head>
+<body data-page="add">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">F</span><span>FinTrack</span></a>
+      <p class="nav-label">WORKSPACE</p>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html"><span>▦</span> Dashboard</a>
+        <a class="nav-link active" href="add-transaction.html"><span>＋</span> Add Transaction</a>
+        <a class="nav-link" href="transactions.html"><span>↔</span> Transaction History</a>
+        <a class="nav-link" href="analysis.html"><span>◔</span> Category Analysis</a>
+        <a class="nav-link" href="currency.html"><span>₹</span> Currency Overview</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="tip-card"><strong>Smart money tip</strong><p>Record transactions regularly to understand your habits.</p></div><button class="theme-button" id="themeToggle" type="button">☼ <span>Switch theme</span></button></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><div><p class="eyebrow">MONEY MANAGEMENT</p><h1>Add transaction</h1><p class="muted">Record your income or expenses in a few seconds.</p></div><a class="button secondary" href="transactions.html">View history</a></header>
+      <section class="panel form-panel">
+        <div class="panel-heading"><div><h2>Transaction details</h2><p class="muted">Fields marked with * are required.</p></div></div>
+        <form id="transactionForm" class="transaction-form">
+          <input type="hidden" id="transactionId">
+          <div class="form-field full"><label for="description">Description *</label><input id="description" type="text" placeholder="e.g. Monthly salary" maxlength="70" required></div>
+          <div class="form-field"><label for="amount">Amount (INR) *</label><div class="input-prefix"><span>₹</span><input id="amount" type="number" min="0.01" step="0.01" placeholder="0.00" required></div></div>
+          <div class="form-field"><label for="type">Transaction type *</label><select id="type" required><option value="expense">Expense</option><option value="income">Income</option></select></div>
+          <div class="form-field"><label for="category">Category *</label><select id="category" required><option value="">Select category</option><option>Food</option><option>Transport</option><option>Shopping</option><option>Bills</option><option>Education</option><option>Health</option><option>Entertainment</option><option>Salary</option><option>Freelance</option><option>Investment</option><option>Other</option></select></div>
+          <div class="form-field"><label for="date">Date *</label><input id="date" type="date" required></div>
+          <div class="form-actions full"><button class="button primary" type="submit" id="saveTransaction">Save transaction</button><button class="button secondary" type="reset" id="clearForm">Clear</button></div>
+          <p id="formMessage" class="form-message full" role="status"></p>
+        </form>
+      </section>
+      <footer class="footer">Your transactions are saved in this browser using LocalStorage.</footer>
+    </main>
+  </div>
+</body>
+</html>

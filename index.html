@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinTrack | Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="dashboard">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">F</span><span>FinTrack</span></a>
+      <p class="nav-label">WORKSPACE</p>
+      <nav class="nav-links">
+        <a class="nav-link active" href="index.html"><span>▦</span> Dashboard</a>
+        <a class="nav-link" href="add-transaction.html"><span>＋</span> Add Transaction</a>
+        <a class="nav-link" href="transactions.html"><span>↔</span> Transaction History</a>
+        <a class="nav-link" href="analysis.html"><span>◔</span> Category Analysis</a>
+        <a class="nav-link" href="currency.html"><span>₹</span> Currency Overview</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="tip-card"><strong>Smart money tip</strong><p>Small savings today can build a stronger tomorrow.</p></div>
+        <button class="theme-button" id="themeToggle" type="button">☼ <span>Switch theme</span></button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div><p class="eyebrow">OVERVIEW</p><h1>Dashboard</h1><p class="muted">Here’s what’s happening with your money.</p></div>
+        <a class="button primary" href="add-transaction.html">＋ Add transaction</a>
+      </header>
+
+      <section class="summary-grid">
+        <article class="summary-card balance-card"><div class="card-top"><span>Total balance</span><span class="card-icon">₹</span></div><h2 id="totalBalance">₹0.00</h2><p class="card-note">Your current available balance</p></article>
+        <article class="summary-card"><div class="card-top"><span>Total income</span><span class="card-icon green">↗</span></div><h2 id="totalIncome">₹0.00</h2><p class="card-note">Money received</p></article>
+        <article class="summary-card"><div class="card-top"><span>Total expenses</span><span class="card-icon red">↘</span></div><h2 id="totalExpense">₹0.00</h2><p class="card-note">Money spent</p></article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel">
+          <div class="panel-heading"><div><h2>Recent transactions</h2><p class="muted">Your latest money activity</p></div><a class="text-link" href="transactions.html">View all →</a></div>
+          <div id="recentTransactions" class="transaction-list"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-heading"><div><h2>Spending by category</h2><p class="muted">A quick look at your expenses</p></div><a class="text-link" href="analysis.html">Details →</a></div>
+          <div id="dashboardCategoryChart" class="category-chart"></div>
+        </article>
+      </section>
+      <footer class="footer">FinTrack · Personal Finance Tracker</footer>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinTrack | Currency Overview</title>
+  <link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script>
+</head>
+<body data-page="currency">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">F</span><span>FinTrack</span></a><p class="nav-label">WORKSPACE</p>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html"><span>▦</span> Dashboard</a>
+        <a class="nav-link" href="add-transaction.html"><span>＋</span> Add Transaction</a>
+        <a class="nav-link" href="transactions.html"><span>↔</span> Transaction History</a>
+        <a class="nav-link" href="analysis.html"><span>◔</span> Category Analysis</a>
+        <a class="nav-link active" href="currency.html"><span>₹</span> Currency Overview</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="tip-card"><strong>Currency note</strong><p>Exchange rates change. Refresh to request the latest available rate.</p></div><button class="theme-button" id="themeToggle" type="button">☼ <span>Switch theme</span></button></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><div><p class="eyebrow">CURRENCY TOOLS</p><h1>Currency overview</h1><p class="muted">View an approximate INR to USD conversion.</p></div></header>
+      <section class="panel currency-panel">
+        <div class="currency-intro"><div class="currency-symbol">$</div><div><h2>INR → USD converter</h2><p class="muted">Exchange rate fetched from a public API.</p></div></div>
+        <div class="converter-grid">
+          <div class="form-field"><label for="inrAmount">Amount in Indian Rupees (INR)</label><div class="input-prefix"><span>₹</span><input id="inrAmount" type="number" min="0" step="0.01" value="1000"></div></div>
+          <div class="conversion-result"><span>Estimated value in USD</span><strong id="usdResult">$—</strong></div>
+        </div>
+        <div class="currency-actions"><button class="button primary" id="refreshRate" type="button">↻ Refresh exchange rate</button><span id="rateStatus" class="muted" role="status">Rate has not been loaded yet.</span></div>
+        <p id="rateDetails" class="rate-details">Connect to the internet and refresh to fetch the exchange rate.</p>
+      </section>
+      <section class="panel note-panel"><h2>About exchange rates</h2><p class="muted">The conversion shown here is for reference only. Actual bank, card or payment-provider rates may include fees and differ from this estimate.</p></section>
+      <footer class="footer">FinTrack · Currency overview</footer>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinTrack | Category Analysis</title>
+  <link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script>
+</head>
+<body data-page="analysis">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">F</span><span>FinTrack</span></a><p class="nav-label">WORKSPACE</p>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html"><span>▦</span> Dashboard</a>
+        <a class="nav-link" href="add-transaction.html"><span>＋</span> Add Transaction</a>
+        <a class="nav-link" href="transactions.html"><span>↔</span> Transaction History</a>
+        <a class="nav-link active" href="analysis.html"><span>◔</span> Category Analysis</a>
+        <a class="nav-link" href="currency.html"><span>₹</span> Currency Overview</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="tip-card"><strong>Know your habits</strong><p>Category analysis helps you make informed spending choices.</p></div><button class="theme-button" id="themeToggle" type="button">☼ <span>Switch theme</span></button></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><div><p class="eyebrow">INSIGHTS</p><h1>Category analysis</h1><p class="muted">Understand where your money goes.</p></div><a class="button secondary" href="transactions.html">See transactions</a></header>
+      <section class="summary-grid two-cards">
+        <article class="summary-card"><div class="card-top"><span>Total expense</span><span class="card-icon red">↘</span></div><h2 id="analysisExpense">₹0.00</h2><p class="card-note">Across all categories</p></article>
+        <article class="summary-card"><div class="card-top"><span>Categories used</span><span class="card-icon">◈</span></div><h2 id="categoryCount">0</h2><p class="card-note">Categories with expenses</p></article>
+      </section>
+      <section class="panel"><div class="panel-heading"><div><h2>Expense breakdown</h2><p class="muted">Category-wise spending summary</p></div></div><div id="analysisChart" class="large-category-chart"></div></section>
+      <footer class="footer">Analysis is calculated from your saved transactions.</footer>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinTrack | Transaction History</title>
+  <link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script>
+</head>
+<body data-page="transactions">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">F</span><span>FinTrack</span></a><p class="nav-label">WORKSPACE</p>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html"><span>▦</span> Dashboard</a>
+        <a class="nav-link" href="add-transaction.html"><span>＋</span> Add Transaction</a>
+        <a class="nav-link active" href="transactions.html"><span>↔</span> Transaction History</a>
+        <a class="nav-link" href="analysis.html"><span>◔</span> Category Analysis</a>
+        <a class="nav-link" href="currency.html"><span>₹</span> Currency Overview</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="tip-card"><strong>Stay organised</strong><p>Review your transaction history to spot spending patterns.</p></div><button class="theme-button" id="themeToggle" type="button">☼ <span>Switch theme</span></button></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><div><p class="eyebrow">YOUR RECORDS</p><h1>Transaction history</h1><p class="muted">Search, filter, edit or delete your transactions.</p></div><a class="button primary" href="add-transaction.html">＋ Add transaction</a></header>
+      <section class="panel">
+        <div class="toolbar">
+          <div class="search-box"><span>⌕</span><input id="searchTransactions" type="search" placeholder="Search description or category..."></div>
+          <select id="filterType" aria-label="Filter by type"><option value="all">All types</option><option value="income">Income</option><option value="expense">Expense</option></select>
+          <select id="filterCategory" aria-label="Filter by category"><option value="all">All categories</option><option>Food</option><option>Transport</option><option>Shopping</option><option>Bills</option><option>Education</option><option>Health</option><option>Entertainment</option><option>Salary</option><option>Freelance</option><option>Investment</option><option>Other</option></select>
+          <button class="button secondary" id="exportCsv" type="button">↓ Export CSV</button>
+        </div>
+        <div class="table-wrap"><table><thead><tr><th>Description</th><th>Category</th><th>Date</th><th>Type</th><th class="align-right">Amount</th><th>Actions</th></tr></thead><tbody id="transactionTableBody"></tbody></table></div>
+        <p id="transactionCount" class="muted table-foot"></p>
+      </section>
+      <footer class="footer">FinTrack · Transaction history</footer>
+    </main>
+  </div>
+</body>
+</html>
