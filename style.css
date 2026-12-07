@@ -6,3 +6,107 @@ body.dark{--bg:#111827;--surface:#1b2535;--surface-2:#222e40;--text:#edf2fb;--mu
 @media(max-width:1000px){.sidebar{width:215px}.main-content{margin-left:215px;padding:30px 25px}.content-grid{grid-template-columns:1fr}.summary-grid{gap:11px}.summary-card{padding:17px}}
 @media(max-width:720px){.sidebar{position:static;width:auto;height:auto;padding:15px}.brand{padding:0 5px 15px}.nav-label,.sidebar-bottom{display:none}.nav-links{display:flex;overflow-x:auto;padding-bottom:3px}.nav-link{flex:0 0 auto;height:38px;font-size:11px;padding:0 10px}.nav-link span{font-size:15px}.main-content{margin:0;padding:24px 15px}.topbar{align-items:flex-start}.topbar h1{font-size:23px}.topbar>.button,.topbar>a{font-size:11px;padding:10px}.summary-grid{grid-template-columns:1fr}.summary-grid.two-cards{grid-template-columns:1fr 1fr}.summary-card h2{font-size:21px}.panel{padding:17px}.transaction-form,.converter-grid{grid-template-columns:1fr}.full{grid-column:auto}.toolbar select{flex:1}.large-category-chart .chart-row{grid-template-columns:85px 1fr 85px}.chart-row{grid-template-columns:75px 1fr auto}.currency-panel{padding:19px}}
 @media(max-width:420px){.nav-link{font-size:0;gap:0}.nav-link span{font-size:18px}.summary-grid.two-cards{grid-template-columns:1fr}.topbar{flex-direction:column}.topbar>a{align-self:flex-start}}
+/* =================================
+   FINTRACK CATEGORY PIE CHART
+================================= */
+
+.pie-chart-layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 45px;
+  padding: 25px 10px;
+  flex-wrap: wrap;
+}
+
+.pie-chart {
+  width: 260px;
+  height: 260px;
+  min-width: 260px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.pie-chart-center {
+  width: 145px;
+  height: 145px;
+  background: var(--card);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 12px;
+}
+
+.pie-chart-center small {
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.pie-chart-center strong {
+  font-size: 18px;
+  color: var(--text);
+}
+
+.pie-legend {
+  flex: 1;
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pie-legend-item {
+  display: grid;
+  grid-template-columns: 12px minmax(70px, 1fr) auto auto;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.pie-swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+}
+
+.pie-category {
+  color: var(--text);
+}
+
+.pie-percentage {
+  color: var(--muted);
+}
+
+.pie-legend-item strong {
+  color: var(--text);
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .pie-chart-layout {
+    gap: 25px;
+  }
+
+  .pie-chart {
+    width: 220px;
+    height: 220px;
+    min-width: 220px;
+  }
+
+  .pie-chart-center {
+    width: 125px;
+    height: 125px;
+  }
+
+  .pie-legend {
+    width: 100%;
+  }
+}
