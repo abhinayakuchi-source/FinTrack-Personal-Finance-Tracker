@@ -151,15 +151,15 @@ You can also open the project using Visual Studio Code and run it with the Live 
 
 ## 📸 Screenshots
 
-Add your actual project screenshots in this section after capturing them.
+project screenshots
 
 | Page | Screenshot |
 |---|---|
-| Dashboard | Add dashboard screenshot here |
-| Add Transaction | Add transaction form screenshot here |
-| Transaction History | Add transaction history screenshot here |
-| Expense Analysis | Add analysis screenshot here |
-| Currency Converter | Add currency converter screenshot here |
+| Dashboard | Adding dashboard screenshot here |
+| Add Transaction | Adding transaction form screenshot here |
+| Transaction History | Adding transaction history screenshot here |
+| Expense Analysis | Adding analysis screenshot here |
+| Currency Converter | Adding currency converter screenshot here |
 
 To display an image in this README, upload it to your repository and use:
 
