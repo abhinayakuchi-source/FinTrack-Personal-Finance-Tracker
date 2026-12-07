@@ -102,9 +102,9 @@ Income-Expense-Tracker/
 │
 ├── style.css
 │
-├── script.js
+├── app.js
 │
-├── assets/
+├── screenshots/
 │   └── (Project images and other assets)
 │
 └── README.md
